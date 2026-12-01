@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there ! 
+ 🔭  I am a Technical Project Manager/ Agile Coach by profession and wanted to learn more about how GitHub Works!👋
 
 <!--
 **subhadipmoulick/subhadipmoulick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
